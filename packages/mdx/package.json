@@ -62,7 +62,7 @@
     "autoprefixer": "^9.8.2",
     "click-to-react-component": "^1.0.8",
     "cssnano": "^4.1.10",
-    "diff": "^4.0.2",
+    "diff": "^8.0.3",
     "esbuild": "^0.13.2",
     "hast-util-to-estree": "^1.4.0",
     "is-plain-obj": "^3.0.0",
